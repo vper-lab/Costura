@@ -617,6 +617,25 @@ h3 {
   font-size: 0.9rem;
 }
 
+.footer-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-credit {
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.85rem;
+}
+
+.footer-credit a {
+  color: white;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @media (min-width: 681px) {
   .site-header {
     position: sticky;
@@ -666,9 +685,14 @@ h3 {
   }
 
   .footer {
+    gap: 12px;
+    padding: 30px clamp(24px, 5vw, 72px);
+  }
+
+  .footer-main {
+    width: 100%;
     flex-direction: row;
     justify-content: space-between;
-    padding: 30px clamp(24px, 5vw, 72px);
   }
 }
 
